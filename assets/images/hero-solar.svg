@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 980">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#e7f3ff"/>
+      <stop offset="54%" stop-color="#fef8ec"/>
+      <stop offset="100%" stop-color="#a8d0ff"/>
+    </linearGradient>
+    <linearGradient id="sunGlow" x1="0" x2="1">
+      <stop offset="0%" stop-color="#ffd36d" stop-opacity=".95"/>
+      <stop offset="100%" stop-color="#ffc33d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" x2="1">
+      <stop offset="0%" stop-color="#6a4e3f"/>
+      <stop offset="100%" stop-color="#3a291f"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" x2="1">
+      <stop offset="0%" stop-color="#f7f2e8"/>
+      <stop offset="100%" stop-color="#e4daca"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" x2="1">
+      <stop offset="0%" stop-color="#173c8d"/>
+      <stop offset="100%" stop-color="#09255c"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" x2="1">
+      <stop offset="0%" stop-color="#547932"/>
+      <stop offset="100%" stop-color="#293f18"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="980" fill="url(#sky)"/>
+  <circle cx="210" cy="625" r="200" fill="url(#sunGlow)"/>
+  <path d="M0 540c130-120 283-130 433-84 110 34 176 40 312 4 120-31 221-27 363 48 195 103 324 84 492 24v448H0Z" fill="#d6e6f7"/>
+  <path d="M0 611c116 8 217 78 301 87 125 14 197-37 315-37 154 0 193 74 334 70 110-3 210-73 347-59 111 12 173 57 303 63v245H0Z" fill="#c8dbea"/>
+  <path d="M57 756c34-74 87-112 156-136 55 68 72 101 110 201H0V790c19-7 35-19 57-34Z" fill="url(#grass)"/>
+  <rect x="1036" y="334" width="241" height="267" fill="url(#wall)"/>
+  <polygon points="1008,378 1198,275 1360,349 1360,390 1008,390" fill="url(#roof)"/>
+  <rect x="1128" y="474" width="64" height="127" rx="4" fill="#85695b"/>
+  <rect x="1069" y="416" width="74" height="58" rx="4" fill="#dfeefe"/>
+  <rect x="1188" y="416" width="74" height="58" rx="4" fill="#dfeefe"/>
+  <polygon points="928,580 1452,580 1588,823 774,823" fill="#0a255c"/>
+  <polygon points="928,580 1452,580 1588,823 774,823" fill="url(#panel)"/>
+  <g stroke="#86b8ff" stroke-width="2" opacity=".55">
+    <path d="M834 635h714"/>
+    <path d="M805 684h727"/>
+    <path d="M792 732h724"/>
+    <path d="M778 780h723"/>
+    <path d="M983 580 879 823"/>
+    <path d="M1108 580 1010 823"/>
+    <path d="M1237 580 1145 823"/>
+    <path d="M1360 580 1280 823"/>
+    <path d="M1476 624 1412 823"/>
+  </g>
+  <polygon points="187,675 673,675 757,859 93,859" fill="url(#panel)"/>
+  <g stroke="#8bc0ff" stroke-width="2" opacity=".58">
+    <path d="M208 717h503"/>
+    <path d="M176 759h530"/>
+    <path d="M145 801h548"/>
+    <path d="M267 675 211 859"/>
+    <path d="M381 675 332 859"/>
+    <path d="M498 675 451 859"/>
+    <path d="M610 675 572 859"/>
+  </g>
+  <path d="M0 860h1600v120H0Z" fill="#132849"/>
+</svg>

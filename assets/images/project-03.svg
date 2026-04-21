@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#d7ebff"/>
+  <rect x="174" y="160" width="305" height="94" fill="#dfe5ec"/>
+  <polygon points="157,194 326,122 497,190 497,216 157,216" fill="#6f5a48"/>
+  <rect x="64" y="244" width="512" height="96" rx="8" fill="#143b8e"/>
+  <g stroke="#8fc4ff" stroke-width="2" opacity=".58">
+    <path d="M81 267h477"/>
+    <path d="M81 293h477"/>
+    <path d="M81 320h477"/>
+    <path d="M154 244v96"/>
+    <path d="M249 244v96"/>
+    <path d="M343 244v96"/>
+    <path d="M438 244v96"/>
+  </g>
+  <path d="M0 340h640v80H0Z" fill="#2f5322"/>
+  <circle cx="543" cy="86" r="36" fill="#f4bf31"/>
+</svg>
